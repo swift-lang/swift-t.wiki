@@ -9,3 +9,7 @@ The goal is to incorporate interactive features into the Swift/T language and en
   * status of running tasks (like `ps`)
   * view all data members and inspect them while tasks are running in the background.
 * To run and evaluate multiple Swift/T code snippets.
+
+
+## List of tasks to complete:
+- [ ] Have the `-c` STC flag generate unique names (functions and globals) for tic code. When running `eval`ing `-O0` tic code with multiple workers, the other worker ranks crash and say invalid command name for the `SOFT`, `HARD` proc names. I'm assuming that's because they were redefined using `uplevel #0`.
