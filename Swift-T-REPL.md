@@ -13,3 +13,4 @@ The goal is to incorporate interactive features into the Swift/T language and en
 
 ## List of tasks to complete:
 - [ ] Have the `-c` STC flag generate unique names (functions and globals) for tic code. When running `eval`ing `-O0` tic code with multiple workers, the other worker ranks crash and say invalid command name for the `SOFT`, `HARD` proc names. I'm assuming that's because they were redefined using `uplevel #0`.
+- [ ] REPL should load user-input tic file (only proc definitions and global var assignments), then spawn tasks (max priority) for all other workers to do the same. Then (barrier or not), it should execute any calls in main of the tic.
