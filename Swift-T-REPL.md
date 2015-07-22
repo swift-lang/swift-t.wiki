@@ -5,7 +5,7 @@ The goal is to incorporate interactive features into the Swift/T language and en
 
 ## Main features into the shell-like environment
 * Monitoring commands
-  * overview status including active servers, workers, and engines.
+  * overview status including active servers and workers.
   * status of running tasks (like `ps`)
-  * view all data members and inspect them.
-* To run and evaluate Swift/T code snippets
+  * view all data members and inspect them while tasks are running in the background.
+* To run and evaluate multiple Swift/T code snippets.
