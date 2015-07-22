@@ -16,3 +16,4 @@ The goal is to incorporate interactive features into the Swift/T language and en
 - [ ] REPL should load user-input tic file (only proc definitions and global var assignments), then spawn tasks (max priority) for all other workers to do the same. Then (barrier or not), it should execute any calls in main of the tic.
 - [ ] `ls` command to view state of all global vars. Use the global_map (Tcl dict) that gets created whenever create_globals is called (Tim's new commits).
 - [ ] generated `create` and `multicreate` calls don't use the permanent arg. Might need to fix this since we use `multicreate` instead of `create_globals`. If we don't fix, then the "global" vars we create will be garbage-collected and cause weird errors. See Issue #67.
+- [ ] more formal definition of use cases. Look at things like IPython and how user interacts.
