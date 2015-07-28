@@ -16,7 +16,9 @@ The goal is to incorporate interactive features into the Swift/T language and en
 - [ ] Have the `-c` STC flag generate unique names (functions and globals) for tic code, maybe using prefixes. When running `eval`ing `-O0` tic code with multiple workers, the other worker ranks crash and say invalid command name for the `SOFT`, `HARD` proc names. I'm assuming that's because they were redefined using `uplevel #0`.
 - [x] REPL should load user-input tic file (only proc definitions and global var assignments), then spawn tasks (max priority) for all other workers to do the same. Then (barrier or not), it should execute any calls in main of the tic.
 - [ ] `ls` command to view state of all global vars. Use the global_map (Tcl dict) that gets created whenever create_globals is called (Tim's new commits). Also needs below task.
-- [ ] only create TDs once (on worker 0), and use the globals_map to set the local variables (referencing these TDs) in the other workers. ~~Either make a new version of `create_globals` that doesn't barrier,~~ **EDIT:(servers must participate in `create_globals` events)** or make a new version of `multicreate` that sets permanent flag and creates globals_map.
+- [x] only create TDs once (on worker 0), then create globals_map on all workers (put tasks), and set the variable references on all workers (put tasks).
+- [ ] double check the multicreate permanent thing.
+- [ ] make STC use multicreate_repl instead of declare_globals when `-c` is passed.
 - [x] ~~the local references to the global TDs are being lost at some point along the way~~
 - [x] ~~stdout doesn't work when multiple turbine workers are used (even on worker 0).~~
 - [ ] more formal definition of use cases. Look at things like IPython and how user interacts.
