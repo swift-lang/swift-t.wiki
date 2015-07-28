@@ -17,5 +17,6 @@ The goal is to incorporate interactive features into the Swift/T language and en
 - [x] REPL should load user-input tic file (only proc definitions and global var assignments), then spawn tasks (max priority) for all other workers to do the same. Then (barrier or not), it should execute any calls in main of the tic.
 - [ ] `ls` command to view state of all global vars. Use the global_map (Tcl dict) that gets created whenever create_globals is called (Tim's new commits). Also needs below task.
 - [ ] only create TDs once (on worker 0), and use the globals_map to set the local variables (referencing these TDs) in the other workers. ~~Either make a new version of `create_globals` that doesn't barrier,~~ **EDIT:(servers must participate in `create_globals` events)** or make a new version of `multicreate` that sets permanent flag and creates globals_map.
+- [ ] the local references to the global TDs are being lost at some point along the way
 - [ ] stdout doesn't work when multiple turbine workers are used (even on worker 0).
 - [ ] more formal definition of use cases. Look at things like IPython and how user interacts.
