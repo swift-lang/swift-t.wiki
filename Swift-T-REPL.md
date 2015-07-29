@@ -16,7 +16,7 @@ The goal is to incorporate interactive features into the Swift/T language and en
 - [ ] Have the `-c` STC flag generate unique names (functions and globals) for tic code, maybe using prefixes. When running `eval`ing `-O0` tic code with multiple workers, the other worker ranks crash and say invalid command name for the `SOFT`, `HARD` proc names. I'm assuming that's because they were redefined using `uplevel #0`.
 - [x] REPL should load user-input tic file (only proc definitions and global var assignments), then spawn tasks (max priority) for all other workers to do the same. Then (barrier or not), it should execute any calls in main of the tic.
 - [ ] prompt currently only takes commands once. Make it a proper REPL (loops infinitely)
-    - [ ] possibly rethink this whole compile-userinput-to-tic-then-run. Look for alternatives
+- [ ] previous user input (scripts) are separate from subsequent commands.
     - [ ] dict of global_vars gets rewritten every time a command runs. Use appending instead of rewriting.
     - [ ] import statements have to be stored and reused implicitly during subsequent commands.
     - [ ] function definitions are not sent to all workers, also they need to be reused implicitly.
