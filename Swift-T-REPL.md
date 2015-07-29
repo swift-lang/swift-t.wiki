@@ -15,6 +15,8 @@ The goal is to incorporate interactive features into the Swift/T language and en
 - [x] STC `-c` flag to omit generating boilerplate.
 - [ ] Have the `-c` STC flag generate unique names (functions and globals) for tic code, maybe using prefixes. When running `eval`ing `-O0` tic code with multiple workers, the other worker ranks crash and say invalid command name for the `SOFT`, `HARD` proc names. I'm assuming that's because they were redefined using `uplevel #0`.
 - [x] REPL should load user-input tic file (only proc definitions and global var assignments), then spawn tasks (max priority) for all other workers to do the same. Then (barrier or not), it should execute any calls in main of the tic.
+- [ ] prompt currently only takes commands once. Make it a proper REPL (loops infinitely)
+- [ ] deal with multiline (using %END for now) properly.
 - [ ] `ls` command to view state of all global vars. Use the global_map (Tcl dict) that gets created whenever create_globals is called (Tim's new commits). Also needs below task.
 - [x] only create TDs once (on worker 0), then create globals_map on all workers (put tasks), and set the variable references on all workers (put tasks).
 - [ ] double check the multicreate permanent thing.
