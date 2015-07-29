@@ -21,7 +21,9 @@ The goal is to incorporate interactive features into the Swift/T language and en
     - [ ] import statements have to be stored and reused implicitly during subsequent commands.
     - [ ] function definitions are ~~not~~ **(actually they are, in the tic)** sent to all workers, also they need to be reused implicitly on subsequent script calls.
     - [ ] subsequent scripts cannot access globals from previous scripts
-         - [ ] STC cannot compile undefined globals (look at STC object-file project and linking multiple scripts). Once that's done, tics already define globals_map and all globals.
+         - [ ] STC cannot compile undefined globals (look at STC object-file project and linking 
+multiple scripts). Once that's done, tics already define globals_map and all globals.
+         - [ ] Neither can it do undefined functions.
 - [ ] deal with multiline (using %END for now) properly.
 - [ ] `ls` command to view state of all global vars. Use the global_map (Tcl dict) that gets created whenever create_globals is called (Tim's new commits). Also needs below task.
 - [x] only create TDs once (on worker 0), then create globals_map on all workers (put tasks), and set the variable references on all workers (put tasks).
