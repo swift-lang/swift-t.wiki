@@ -17,7 +17,7 @@ The goal is to incorporate interactive features into the Swift/T language and en
 - [x] REPL should load user-input tic file (only proc definitions and global var assignments), then spawn tasks (max priority) for all other workers to do the same. Then (barrier or not), it should execute any calls in main of the tic.
 - [x] prompt currently only takes commands once. Make it a proper REPL (loops infinitely)
 - [ ] previous user input (scripts) are separate from subsequent commands.
-    - [ ] dict of global_vars gets rewritten every time a command runs. Use appending instead of rewriting.
+    - [x] dict of global_vars gets rewritten every time a command runs. Use appending instead of rewriting.
     - [ ] import statements have to be stored and reused implicitly during subsequent commands.
     - [ ] function definitions are not sent to all workers, also they need to be reused implicitly.
     - [ ] subsequent scripts cannot access globals from previous scripts
