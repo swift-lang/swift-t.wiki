@@ -19,7 +19,7 @@ The goal is to incorporate interactive features into the Swift/T language and en
 - [ ] previous user input (scripts) are separate from subsequent commands.
     - [x] dict of global_vars gets rewritten every time a command runs. Use appending instead of rewriting.
     - [ ] import statements have to be stored and reused implicitly during subsequent commands.
-    - [ ] function definitions are not sent to all workers, also they need to be reused implicitly.
+    - [ ] function definitions are ~~not~~ **(actually they are, in the tic)** sent to all workers, also they need to be reused implicitly on subsequent script calls.
     - [ ] subsequent scripts cannot access globals from previous scripts
          - [ ] STC cannot compile undefined globals (look at STC object-file project and linking multiple scripts). Once that's done, tics already define globals_map and all globals.
 - [ ] deal with multiline (using %END for now) properly.
