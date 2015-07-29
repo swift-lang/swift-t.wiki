@@ -21,4 +21,5 @@ The goal is to incorporate interactive features into the Swift/T language and en
 - [ ] make STC use multicreate_repl instead of declare_globals when `-c` is passed.
 - [x] ~~the local references to the global TDs are being lost at some point along the way~~
 - [x] ~~stdout doesn't work when multiple turbine workers are used (even on worker 0).~~
+- [ ] double-check the put task priority thing.
 - [ ] more formal definition of use cases. Look at things like IPython and how user interacts.
