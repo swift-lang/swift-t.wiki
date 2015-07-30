@@ -43,7 +43,8 @@ multiple scripts). Once that's done, tics already define globals_map and all glo
     - [ ] possibly also display running/waiting tasks
 
 ## Notes on IPython and Jupyter:
-* Look at Notebooks. Text files which have embeddable/runnable chunks of code that produce output (perhaps even visual). So maybe instead of a REPL, it's more like a notebook (like Mathematica). Also, multiple clients can talk to a single kernel.
+* Look at Notebooks. Text files which have embeddable/runnable chunks of code that produce output (perhaps even visual). So maybe instead of a REPL, it's more like a notebook (like Mathematica).
+* "IPython has abstracted and extended the notion of a traditional Read-Evaluate-Print Loop (REPL) environment by decoupling the evaluation into its own process. We call this process a kernel: it receives execution instructions from clients and communicates the results back to them. This decoupling allows us to have several clients connected to the same kernel, and even allows clients and kernels to live on different machines."
 * look at the list of "magics" that IPython uses (meta commands like my `%ls`).
 * look at the [simpler wrapper kernels](http://ipython.org/ipython-doc/dev/development/wrapperkernels.html) for Python and possibly using something like [Pexpect](http://pexpect.readthedocs.org/en/latest/) to start/control the Turbine session
 * look at how other compiled languages implement REPL, like [cling](https://github.com/vgvassilev/cling/)
