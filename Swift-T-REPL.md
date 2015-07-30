@@ -42,3 +42,4 @@ multiple scripts). Once that's done, tics already define globals_map and all glo
 * Look at Notebooks. Text files which have embeddable/runnable chunks of code that produce output (perhaps even visual). So maybe instead of a REPL, it's more like a notebook (like Mathematica).
 * look at the list of "magics" that IPython uses (meta commands like my `%ls`).
 * look at the [simpler wrapper kernels](http://ipython.org/ipython-doc/dev/development/wrapperkernels.html) for Python and possibly using something like [Pexpect](http://pexpect.readthedocs.org/en/latest/) to start/control the Turbine session
+* look at how other compiled languages implement REPL, like [cling](https://github.com/vgvassilev/cling/)
