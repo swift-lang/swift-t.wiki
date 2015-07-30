@@ -9,6 +9,9 @@ The goal is to incorporate interactive features into the Swift/T language and en
   * status of running tasks (like `ps`)
   * view all data members and inspect them while tasks are running in the background.
 * To run and evaluate multiple Swift/T code snippets.
+* History of commands
+* Code-completion
+* Syntax Highlighting
 
 
 ## List of tasks to complete:
