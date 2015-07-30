@@ -25,7 +25,7 @@ The goal is to incorporate interactive features into the Swift/T language and en
 multiple scripts). Once that's done, tics already define globals_map and all globals.
          - [ ] Neither can it do undefined functions.
 - [ ] deal with multiline (using %END for now) properly.
-- [ ] `ls` command to view state of all global vars. Use the global_map (Tcl dict) that gets created whenever create_globals is called (Tim's new commits). Also needs below task.
+- [x] `ls` command to view state of all global vars. Use the global_map (Tcl dict) that gets created whenever create_globals is called (Tim's new commits). Also needs below task.
 - [x] only create TDs once (on worker 0), then create globals_map on all workers (put tasks), and set the variable references on all workers (put tasks).
 - [ ] double check the multicreate permanent thing.
 - [x] make STC use multicreate_repl instead of declare_globals when `-c` is passed.
