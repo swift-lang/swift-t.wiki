@@ -13,6 +13,7 @@ The goal is to incorporate interactive features into the Swift/T language and en
 * Code-completion
 * Syntax Highlighting
 
+See [IPython's main features](http://ipython.org/ipython-doc/2/overview.html#main-features-of-the-interactive-shell) for reference.
 
 ## List of tasks to complete:
 - [x] STC `-c` flag to omit generating boilerplate.
