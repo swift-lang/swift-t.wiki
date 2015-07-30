@@ -49,3 +49,4 @@ multiple scripts). Once that's done, tics already define globals_map and all glo
 * look at the [simpler wrapper kernels](http://ipython.org/ipython-doc/dev/development/wrapperkernels.html) for Python and possibly using something like [Pexpect](http://pexpect.readthedocs.org/en/latest/) to start/control the Turbine session
 * look at how other compiled languages implement REPL, like [cling](https://github.com/vgvassilev/cling/)
 * look at GNU Readline as an easier basic alternative
+* IPython has a [lot of cool stuff on parallel computing](http://ipython.org/ipython-doc/2/parallel/parallel_intro.html)
