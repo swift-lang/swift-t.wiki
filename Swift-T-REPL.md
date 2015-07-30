@@ -34,4 +34,5 @@ multiple scripts). Once that's done, tics already define globals_map and all glo
 - [x] double-check the put task priority thing (make sure the "put to all workers" gives max priority)
 - [ ] more formal definition of use cases. Look at things like IPython and how user interacts. Also look at *in situ* workflows for HPC.
 - [ ] having the REPL (infinite loop) running on rank 0 means that worker is unable to do any work besides REPL. So there need to be more than one worker (3 ranks minimum). Is this a problem?
-- [ ] stupid REPL loop code has redundant checks (make it cleaner)
+- [ ] `ps` command to look at status of all ranks
+    - [ ] possibly also display running/waiting tasks
