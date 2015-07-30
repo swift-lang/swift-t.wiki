@@ -37,3 +37,7 @@ multiple scripts). Once that's done, tics already define globals_map and all glo
 - [ ] having the REPL (infinite loop) running on rank 0 means that worker is unable to do any work besides REPL. So there need to be more than one worker (3 ranks minimum). Is this a problem?
 - [ ] `ps` command to look at status of all ranks
     - [ ] possibly also display running/waiting tasks
+
+## Notes on IPython and Jupyter:
+* Look at Notebooks. Text files which have embeddable/runnable chunks of code that produce output (perhaps even visual). So maybe instead of a REPL, it's more like a notebook (like Mathematica).
+* look at the list of "magics" that IPython uses (meta commands like my `%ls`).
