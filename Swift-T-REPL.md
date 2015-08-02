@@ -3,12 +3,12 @@ See [this](https://github.com/swift-lang/swift-t/issues/62) issue for current pr
 ## Summary
 The goal is to incorporate interactive features into the Swift/T language and environment, so users could interactively run Swift code and monitor its progress, making it easier to learn Swift and prototype Swift code.
 
-## Main features into the shell-like environment
+## Feature List
 * To run and evaluate multiple Swift/T code snippets.
 * History of commands
 * Code-completion
 * Syntax Highlighting
-* Namespace that contains variables, function definitions, etc.
+* Interactive Namespace that contains variables, function definitions, etc.
 * "magic" functions
     * %run to run scripts
     * %reset to reset namespace
