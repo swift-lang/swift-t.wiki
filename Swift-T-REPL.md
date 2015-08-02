@@ -18,6 +18,7 @@ The goal is to incorporate interactive features into the Swift/T language and en
         * status of running tasks (like `ps`)
         * view all data members and inspect them while tasks are running in the background
 * System shell commands (different from Swift app functions, probably just run in IPython)
+* Notebook (web application)
 
 See [IPython's main features](http://ipython.org/ipython-doc/2/overview.html#main-features-of-the-interactive-shell) for reference.
 
