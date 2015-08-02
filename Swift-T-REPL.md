@@ -5,7 +5,7 @@ The goal is to incorporate interactive features into the Swift/T language and en
 
 ## Feature List
 * To run and evaluate multiple Swift/T code snippets.
-* History of commands
+* History of commands (In and Out)
 * Code-completion
 * Syntax Highlighting
 * Interactive Namespace that contains variables, function definitions, etc.
