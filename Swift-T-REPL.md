@@ -4,14 +4,18 @@ See [this](https://github.com/swift-lang/swift-t/issues/62) issue for current pr
 The goal is to incorporate interactive features into the Swift/T language and environment, so users could interactively run Swift code and monitor its progress, making it easier to learn Swift and prototype Swift code.
 
 ## Main features into the shell-like environment
-* Monitoring commands
-  * overview status including active servers and workers.
-  * status of running tasks (like `ps`)
-  * view all data members and inspect them while tasks are running in the background.
 * To run and evaluate multiple Swift/T code snippets.
 * History of commands
 * Code-completion
 * Syntax Highlighting
+* Namespace that contains variables, function definitions, etc.
+* "magic" functions
+    * %run to run scripts
+    * %reset to reset namespace
+    * Monitoring commands
+        * overview status including active servers and workers.
+        * status of running tasks (like `ps`)
+        * view all data members and inspect them while tasks are running in the background
 
 See [IPython's main features](http://ipython.org/ipython-doc/2/overview.html#main-features-of-the-interactive-shell) for reference.
 
