@@ -9,6 +9,7 @@ The goal is to incorporate interactive features into the Swift/T language and en
 * Code-completion
 * Syntax Highlighting
 * Interactive Namespace that contains variables, function definitions, etc.
+* Session logging and restoring
 * "magic" functions
     * %run to run scripts
     * %reset to reset namespace
