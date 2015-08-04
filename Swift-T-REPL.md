@@ -32,9 +32,8 @@ See [IPython's main features](http://ipython.org/ipython-doc/2/overview.html#mai
     - [ ] import statements have to be stored and reused implicitly during subsequent commands.
     - [ ] function definitions are ~~not~~ **(actually they are, in the tic)** sent to all workers, also they need to be reused implicitly on subsequent script calls.
     - [ ] subsequent scripts cannot access globals from previous scripts
-         - [ ] STC cannot compile undefined globals (look at STC object-file project and linking 
-multiple scripts). Once that's done, tics already define globals_map and all globals.
-         - [ ] Neither can it do undefined functions.
+        - [ ] add `extern` keyword to STC so it declares a variable (does not allocate or store value in them). Does not generate `declare_globals` or `turbine::store*` call.
+        - [ ] keep track of all global variables so far, and implicitly prepend global variable extern declaration for every new user script.
     - [ ] how would a user redefine global variables and functions in subsequent scripts?
 - [ ] deal with multiline (using %END for now) properly.
 - [x] `ls` command to view state of all global vars. Use the global_map (Tcl dict) that gets created whenever create_globals is called (Tim's new commits). Also needs below task.
