@@ -34,7 +34,8 @@ See [IPython's main features](http://ipython.org/ipython-doc/2/overview.html#mai
     - [ ] subsequent scripts cannot access globals from previous scripts
         - [x] add `extern` keyword to STC so it declares a variable (does not allocate or store value in them). Does not generate `declare_globals` or `turbine::store*` call.
         - [x] STC should ignore `undefined variable` errors for `extern`ly declared variables.
-        - [ ] keep track of all global variables so far, and implicitly prepend global variable extern declaration for every new user script.
+        - [x] ~~keep track of all global variables so far, and~~ implicitly prepend all global variable extern declaration for every new user script.
+        - [ ] Remove the four globals `HARD`, `SOFT`, `RANK`, and `NODE` when `-c` flag is used.
     - [ ] how would a user redefine global variables and functions in subsequent scripts?
 - [ ] deal with multiline (using %END for now) properly.
 - [x] `ls` command to view state of all global vars. Use the global_map (Tcl dict) that gets created whenever create_globals is called (Tim's new commits). Also needs below task.
