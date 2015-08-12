@@ -33,7 +33,7 @@ See [IPython's main features](http://ipython.org/ipython-doc/2/overview.html#mai
     - [ ] function definitions are ~~not~~ **(actually they are, in the tic)** sent to all workers, also they need to be reused implicitly on subsequent script calls.
     - [ ] subsequent scripts cannot access globals from previous scripts
         - [x] add `extern` keyword to STC so it declares a variable (does not allocate or store value in them). Does not generate `declare_globals` or `turbine::store*` call.
-        - [ ] STC should ignore `undefined variable` errors for `extern`ly declared variables.
+        - [x] STC should ignore `undefined variable` errors for `extern`ly declared variables.
         - [ ] keep track of all global variables so far, and implicitly prepend global variable extern declaration for every new user script.
     - [ ] how would a user redefine global variables and functions in subsequent scripts?
 - [ ] deal with multiline (using %END for now) properly.
