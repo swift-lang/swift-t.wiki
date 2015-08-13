@@ -32,7 +32,7 @@ See [IPython's main features](http://ipython.org/ipython-doc/2/overview.html#mai
     - [ ] import statements have to be stored and reused implicitly during subsequent commands.
     - [ ] function definitions are ~~not~~ **(actually they are, in the tic)** sent to all workers, also they need to be reused implicitly on subsequent script calls. Possibly use ANTLR Python in the jupyter kernel to parse functions and save them.
     - [ ] function pruning is not disabled when both `-c` and `-O0` flags are on.
-    - [ ] subsequent scripts cannot access globals from previous scripts
+    - [x] subsequent scripts cannot access globals from previous scripts
         - [x] add `extern` keyword to STC so it declares a variable (does not allocate or store value in them). Does not generate `declare_globals` or `turbine::store*` call.
         - [x] STC should ignore `undefined variable` errors for `extern`ly declared variables.
         - [x] ~~keep track of all global variables so far, and~~ implicitly prepend all global variable extern declaration for every new user script.
