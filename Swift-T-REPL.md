@@ -27,7 +27,7 @@ See [IPython's main features](http://ipython.org/ipython-doc/2/overview.html#mai
 - [ ] Have the `-c` STC flag generate unique names (functions and globals) for tic code, maybe using prefixes. When running `eval`ing `-O0` tic code with multiple workers, the other worker ranks crash and say invalid command name for the `SOFT`, `HARD` proc names. I'm assuming that's because they were redefined using `uplevel #0`.
 - [x] REPL should load user-input tic file (only proc definitions and global var assignments), then spawn tasks (max priority) for all other workers to do the same. Then (barrier or not), it should execute any calls in main of the tic.
 - [x] prompt currently only takes commands once. Make it a proper REPL (loops infinitely), exits when given %EXIT command
-- [ ] previous user input (scripts) are separate from subsequent commands.
+- [x] previous user input (scripts) are separate from subsequent commands.
     - [x] dict of global_vars gets rewritten every time a command runs. Use appending instead of rewriting.
     - [ ] import statements have to be stored and reused implicitly during subsequent commands.
     - [ ] function definitions are ~~not~~ **(actually they are, in the tic)** sent to all workers, also they need to be reused implicitly on subsequent script calls.
@@ -47,6 +47,7 @@ See [IPython's main features](http://ipython.org/ipython-doc/2/overview.html#mai
 - [x] ~~stdout doesn't work when multiple turbine workers are used (even on worker 0).~~
 - [x] double-check the put task priority thing (make sure the "put to all workers" gives max priority)
 - [ ] more formal definition of use cases. Look at things like IPython and how user interacts. Also look at *in situ* workflows for HPC.
+- [ ] proper solutions for the four builtin location globals in STC, so that object files work.
 - [ ] having the REPL (infinite loop) running on rank 0 means that worker is unable to do any work besides REPL. So there need to be more than one worker (3 ranks minimum). Is this a problem?
 - [ ] `ps` command to look at status of all ranks
     - [ ] possibly also display running/waiting tasks
