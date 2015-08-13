@@ -31,6 +31,7 @@ See [IPython's main features](http://ipython.org/ipython-doc/2/overview.html#mai
     - [x] dict of global_vars gets rewritten every time a command runs. Use appending instead of rewriting.
     - [ ] import statements have to be stored and reused implicitly during subsequent commands.
     - [ ] function definitions are ~~not~~ **(actually they are, in the tic)** sent to all workers, also they need to be reused implicitly on subsequent script calls.
+    - [ ] function pruning is not disabled when both `-c` and `-O0` flags are on.
     - [ ] subsequent scripts cannot access globals from previous scripts
         - [x] add `extern` keyword to STC so it declares a variable (does not allocate or store value in them). Does not generate `declare_globals` or `turbine::store*` call.
         - [x] STC should ignore `undefined variable` errors for `extern`ly declared variables.
