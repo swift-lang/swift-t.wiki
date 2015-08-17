@@ -38,13 +38,16 @@ See [IPython's main features](http://ipython.org/ipython-doc/2/overview.html#mai
         - [x] ~~keep track of all global variables so far, and~~ implicitly prepend all global variable extern declaration for every new user script.
         - [x] Remove the four globals `HARD`, `SOFT`, `RANK`, and `NODE` ~~when `-c` flag is used.~~ Decided to remove them manually in Tcl REPL.
     - [ ] how would a user redefine global variables and functions in subsequent scripts?
-- [ ] deal with multiline (using %END for now) properly.
+- [x] ~~deal with multiline (using %END for now) properly.~~ taken care of by Jupyter's client-to-kernel mechanism (each line is sent to be compiled).
 - [ ] Jupyter kernel for Swift/T
     - [ ] kernel should start up a turbine instance that runs the REPL in a (blocking) worker.
     - [ ] set up two pipes between the kernel and the REPL.
     - [ ] the kernel writes any input it gets to the pipe, and the REPL executes user script coming from pipe.
     - [ ] REPL needs to write back all the output to the pipe, so that the kernel can print it out to stdout.
     - [ ] once that's done, we can implement magic commands.
+    - [ ] deciding whether to continue input or to send to kernel's `do_execute()`.
+    - [ ] syntax highlighting (reuse ANTLR grammar)
+    - [ ] code completion
 - [x] `ls` command to view state of all global vars. Use the global_map (Tcl dict) that gets created whenever create_globals is called (Tim's new commits). Also needs below task.
 - [x] only create TDs once (on worker 0), then create globals_map on all workers (put tasks), and set the variable references on all workers (put tasks).
 - [ ] double check the multicreate permanent thing.
