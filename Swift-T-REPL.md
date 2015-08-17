@@ -48,6 +48,7 @@ See [IPython's main features](http://ipython.org/ipython-doc/2/overview.html#mai
     - [ ] deciding whether to continue input or to send to kernel's `do_execute()`.
     - [ ] syntax highlighting (reuse ANTLR grammar)
     - [ ] code completion
+    - [ ] figure out how to pass number of processes to turbine command when a kernel starts
 - [x] `ls` command to view state of all global vars. Use the global_map (Tcl dict) that gets created whenever create_globals is called (Tim's new commits). Also needs below task.
 - [x] only create TDs once (on worker 0), then create globals_map on all workers (put tasks), and set the variable references on all workers (put tasks).
 - [ ] double check the multicreate permanent thing.
