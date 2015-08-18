@@ -46,8 +46,9 @@ See [IPython's main features](http://ipython.org/ipython-doc/2/overview.html#mai
         - [ ] ~~turbine repl stuck on first stdin (looping over and over). Check stdin buffers in tcl, maybe we have to flush it(?). Also check `fconfigure`.~~
     - [x] ~~REPL needs to write back all the output to the pipe, so that the kernel can print it out to stdout.~~
     - [x] kernel acts as a socket server to send then receive to turbine repl.
-    - [ ] turbine repl acts as a socket client to receive then send back to kernel.
+    - [x] turbine repl acts as a socket client to receive then send back to kernel.
         - [ ] redirect turbine stdout to the socket client connection to send it back to kernel safely.
+        - [ ] turbine repl should handle errors gracefully and close socket properly.
     - [ ] fix kernel shutdown to terminate turbine (zombie processes).
     - [ ] once that's done, we can implement magic commands.
     - [ ] deciding whether to continue input or to send to kernel's `do_execute()`.
