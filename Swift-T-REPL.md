@@ -48,6 +48,7 @@ See [IPython's main features](http://ipython.org/ipython-doc/2/overview.html#mai
     - [x] kernel acts as a socket server to send then receive to turbine repl.
     - [ ] turbine repl acts as a socket client to receive then send back to kernel.
         - [ ] redirect turbine stdout to the socket client connection to send it back to kernel safely.
+    - [ ] fix kernel shutdown to terminate turbine (zombie processes).
     - [ ] once that's done, we can implement magic commands.
     - [ ] deciding whether to continue input or to send to kernel's `do_execute()`.
     - [ ] syntax highlighting (reuse ANTLR grammar)
