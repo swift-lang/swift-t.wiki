@@ -40,7 +40,7 @@ See [IPython's main features](http://ipython.org/ipython-doc/2/overview.html#mai
     - [ ] how would a user redefine global variables and functions in subsequent scripts?
 - [x] ~~deal with multiline (using %END for now) properly.~~ taken care of by Jupyter's client-to-kernel mechanism (each line is sent to be compiled).
 - [ ] Jupyter kernel for Swift/T
-    - [x] ~~kernel should start up a turbine instance that runs the REPL in a (blocking) worker.~~
+    - [x] kernel should start up a turbine instance that runs the REPL in a (blocking) worker.
     - [x] ~~set up two pipes between the kernel and the REPL.~~
     - [x] ~~the kernel writes any input it gets to the pipe, and the REPL executes user script coming from pipe.~~
         - [ ] ~~turbine repl stuck on first stdin (looping over and over). Check stdin buffers in tcl, maybe we have to flush it(?). Also check `fconfigure`.~~
