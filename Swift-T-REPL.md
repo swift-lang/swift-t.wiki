@@ -37,6 +37,7 @@ See [IPython's main features](http://ipython.org/ipython-doc/2/overview.html#mai
         - [x] STC should ignore `undefined variable` errors for `extern`ly declared variables.
         - [x] ~~keep track of all global variables so far, and~~ implicitly prepend all global variable extern declaration for every new user script.
         - [x] Remove the four globals `HARD`, `SOFT`, `RANK`, and `NODE` ~~when `-c` flag is used.~~ Decided to remove them manually in Tcl REPL.
+    - [ ] extern statements still cause STC errors inside for loops and other blocks (maybe functions)
     - [ ] how would a user redefine global variables and functions in subsequent scripts?
 - [x] ~~deal with multiline (using %END for now) properly.~~ taken care of by Jupyter's client-to-kernel mechanism (each line is sent to be compiled).
 - [ ] Jupyter kernel for Swift/T
