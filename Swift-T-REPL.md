@@ -53,7 +53,7 @@ See [IPython's main features](http://ipython.org/ipython-doc/2/overview.html#mai
         - [ ] kernel should also close or restart repl if it fails.
     - [ ] fix kernel shutdown to terminate turbine (zombie processes).
     - [ ] once that's done, we can implement magic commands.
-    - [ ] deciding whether to continue input or to send to kernel's `do_execute()`.
+    - [ ] deciding whether to continue input or to send to kernel's `do_execute()`. **TEMPORARY FIX DONE**
     - [ ] syntax highlighting (reuse ANTLR grammar)
     - [ ] code completion
     - [ ] figure out how to pass number of processes to turbine command when a kernel starts
