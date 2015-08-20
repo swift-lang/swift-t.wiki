@@ -49,6 +49,7 @@ See [IPython's main features](http://ipython.org/ipython-doc/2/overview.html#mai
     - [x] turbine repl acts as a socket client to receive then send back to kernel.
         - [ ] redirect turbine stdout to the socket client connection to send it back to kernel safely. Also need to figure out how to output that nicely to Jupyter client (stdout might work in terminal, but not in a webapp). Tasks running in the background might print stuff out, we can't asynchronously send that to the client (maybe there's no solution for this, but that's why we have %ls command)
         - [ ] turbine repl should handle errors gracefully and close socket properly.
+        - [ ] kernel should also close or restart repl if it fails.
     - [ ] fix kernel shutdown to terminate turbine (zombie processes).
     - [ ] once that's done, we can implement magic commands.
     - [ ] deciding whether to continue input or to send to kernel's `do_execute()`.
