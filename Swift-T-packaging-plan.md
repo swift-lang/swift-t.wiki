@@ -15,6 +15,7 @@ _aka SPP_
 * `build-all` works
 * Release packaging is broken since the move to GitHub
 * Debian - in progress
+* Always need feedback on documentation
 
 # Harder questions
 
