@@ -28,6 +28,16 @@ _aka SPP_
 
 turbine should be made to work with the non-dev packages.  (The dev packages will install many header files.)
 
+# Scripts
+
+The old attempt at Debian is here: 
+
+https://github.com/swift-lang/swift-t/blob/master/dev/build/package-debian.zsh
+
+It should be integrated (for code reuse) with the new (working) source code release package tool: 
+
+https://github.com/swift-lang/swift-t/blob/master/dev/build/make-release-pkg.zsh
+
 # Harder questions
 
 * How to document 3rd party installations (especially MPI, Tcl).  Wozniak favors minimal documentation for these things.
