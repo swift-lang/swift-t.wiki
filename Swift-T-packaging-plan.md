@@ -17,6 +17,17 @@ _aka SPP_
 * Debian - in progress
 * Always need feedback on documentation
 
+# Goals 
+
+6 packages 
+
+* libexmcutils{-dev}
+* libadlbx{-dev}
+* turbine
+* stc
+
+turbine should be made to work with the non-dev packages.  (The dev packages will install many header files.)
+
 # Harder questions
 
 * How to document 3rd party installations (especially MPI, Tcl).  Wozniak favors minimal documentation for these things.
